@@ -15,19 +15,7 @@ Perfect for networking events, digital business cards, and contact sharing. When
 
 ## 📦 Installation
 
-First, make sure you have Node.js installed (version 16 or higher recommended).
-
-Then install the library using npm:
-
-```bash
-npm install qr-business-card-generator
-```
-
-Or if you prefer yarn:
-
-```bash
-yarn add qr-business-card-generator
-```
+Installation via package managers (npm, pip, or others) may be added in the future. For now, please clone this repository and use it directly from the source code.
 
 ## 🚀 Quick Start
 
